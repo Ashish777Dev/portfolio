@@ -1,13 +1,13 @@
-import Header from "./Header";
-import HeroSection from "./HeroSection";
-import ProjectSection from "./ProjectSection";
+import { Routes, Route } from "react-router-dom";
+import Home from "./Home";
+import ProjectDetail from "./ProjectDetail";
+
 function App() {
   return (
-    <div className="App">
-      <Header />
-      <HeroSection />
-      <ProjectSection />
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/project/:id" element={<ProjectDetail />} />
+    </Routes>
   );
 }
 
