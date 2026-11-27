@@ -1,0 +1,74 @@
+[
+  {
+    "id": "project-one",
+    "title": "Project One",
+    "summary": "One or two lines that explain what this project does and who it helps.",
+    "stack": ["React", "Node", "MongoDB"],
+    "role": "Full-stack developer",
+    "year": "2026",
+    "liveUrl": "https://example.com",
+    "githubUrl": "https://github.com/your-username/project-one",
+    "screenshot": "",
+    "problem": "Describe what was broken or missing, and who it affected.",
+    "solution": "Describe what you built and the main idea behind it.",
+    "buildLog": [
+      "Planned the data and the screens.",
+      "Built the backend routes and connected the database.",
+      "Connected the frontend and fixed the bugs."
+    ]
+  },
+  {
+    "id": "project-two",
+    "title": "Project Two",
+    "summary": "One or two lines that explain what this project does and who it helps.",
+    "stack": ["Express", "MongoDB", "JavaScript"],
+    "role": "Backend developer",
+    "year": "2026",
+    "liveUrl": "https://example.com",
+    "githubUrl": "https://github.com/your-username/project-two",
+    "screenshot": "",
+    "problem": "Describe what was broken or missing, and who it affected.",
+    "solution": "Describe what you built and the main idea behind it.",
+    "buildLog": [
+      "Designed the database model.",
+      "Wrote the create, read, update, and delete routes.",
+      "Tested every route and added error messages."
+    ]
+  },
+  {
+    "id": "project-three",
+    "title": "Project Three",
+    "summary": "One or two lines that explain what this project does and who it helps.",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "role": "Frontend developer",
+    "year": "2025",
+    "liveUrl": "https://example.com",
+    "githubUrl": "https://github.com/your-username/project-three",
+    "screenshot": "",
+    "problem": "Describe what was broken or missing, and who it affected.",
+    "solution": "Describe what you built and the main idea behind it.",
+    "buildLog": [
+      "Sketched the layout for desktop and phone.",
+      "Built the page with HTML and CSS.",
+      "Added the JavaScript behavior and checked it on a phone."
+    ]
+  },
+  {
+    "id": "project-four",
+    "title": "Project Four",
+    "summary": "One or two lines that explain what this project does and who it helps.",
+    "stack": ["React", "CSS"],
+    "role": "Frontend developer",
+    "year": "2025",
+    "liveUrl": "https://example.com",
+    "githubUrl": "https://github.com/your-username/project-four",
+    "screenshot": "",
+    "problem": "Describe what was broken or missing, and who it affected.",
+    "solution": "Describe what you built and the main idea behind it.",
+    "buildLog": [
+      "Split the page into components.",
+      "Passed data to each component with props.",
+      "Styled it and made it responsive."
+    ]
+  }
+]
