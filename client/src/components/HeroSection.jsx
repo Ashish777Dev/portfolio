@@ -4,7 +4,7 @@ const HeroSection = () => {
       <div className="prompt">$ whoami</div>
       <h1>
         &gt; Hi, I&apos;m{" "}
-        <span style={{ whiteSpace: "nowrap" }}>[Ashish Vasava]</span>.
+        <span style={{ whiteSpace: "nowrap" }}>[ASHISH VASAVA]</span>.
         <br />
         <span className="green">I build things that work.</span>
       </h1>
