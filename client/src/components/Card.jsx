@@ -1,14 +1,12 @@
 import { Link } from "react-router-dom";
+import WindowDots from "./WindowDots";
 
 const Card = ({ title, id, stack }) => {
   return (
-    <Link to={id} className="card-link">
+    <Link to={`/project/${id}`} className="card-link">
       <div className="card">
-        <div className="window-dots">
-          <span className="dot-1"></span>
-          <span className="dot-2"></span>
-          <span className="dot-3"></span>
-        </div>
+        {/* reusable component */}
+        <WindowDots />
         <div className="card-info">
           <h5>{title}</h5>
           <div className="stack-tags">
