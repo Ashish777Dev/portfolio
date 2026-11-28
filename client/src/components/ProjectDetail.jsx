@@ -1,17 +1,41 @@
-import React from "react";
+import { useContext } from "react";
+import { Link, useParams } from "react-router-dom";
+import { PortfolioContext } from "../context/PortfolioContext";
+import "./ProjectDetail.css";
+import WindowDots from "./WindowDots";
 
 const ProjectDetail = () => {
+  const { id } = useParams();
+  const { projectDetails } = useContext(PortfolioContext);
+
+  const project = projectDetails.find((project) => project.id === id);
+
+  if (!project) {
+    return (
+      <main className="project-detail">
+        <Link to="/">&lt; cd ..</Link>
+        <p>Project not found!</p>
+      </main>
+    );
+  }
+
   return (
     <main className="project-detail">
       <section className="name-and-description">
-        <p id="project-id">[ Project 01 ]</p>
-        <h1>Project one_</h1>
+        <p id="project-id">{project.id}</p>
+        <h1>{project.title}</h1>
         <p>
           One or two lines that explain what this project does and who it helps.
         </p>
+        <div>
+          <button id="demo-btn">Live demo</button>
+          <button id="source-btn">Source code</button>
+        </div>
       </section>
       <section className="preview">
-        <div>
+        <div className="project-image">
+          <WindowDots title={"preview.png"} />
+
           <img src="" alt="project-perview-image" srcset="" />
         </div>
         <span className="stack"></span>
