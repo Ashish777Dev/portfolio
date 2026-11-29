@@ -1,0 +1,22 @@
+[
+  {
+    "id": "languages",
+    "name": "languages",
+    "skills": ["JavaScript", "HTML", "CSS"]
+  },
+  {
+    "id": "frontend",
+    "name": "frontend",
+    "skills": ["React", "Responsive design"]
+  },
+  {
+    "id": "backend",
+    "name": "backend",
+    "skills": ["Node.js", "Express", "MongoDB"]
+  },
+  {
+    "id": "tools",
+    "name": "tools",
+    "skills": ["Git", "GitHub", "VS Code"]
+  }
+]
