@@ -4,6 +4,9 @@ import { PortfolioContext } from "../context/PortfolioContext";
 import "./ProjectDetail.css";
 import WindowDots from "./WindowDots";
 
+import Tag from "./Tag";
+import InfoCell from "./InfoCell";
+
 const ProjectDetail = () => {
   const { id } = useParams();
   const { projectDetails } = useContext(PortfolioContext);
@@ -35,22 +38,36 @@ const ProjectDetail = () => {
       <section className="preview">
         <div className="project-image">
           <WindowDots title={"preview.png"} />
-
-          <img src="" alt="project-perview-image" srcset="" />
+          <div id="image-holder">
+            {project.screenshot ? (
+              <img src="" alt={project.title} srcset="" />
+            ) : (
+              <h5 id="no-screenshot">[ screenshot ]</h5>
+            )}
+          </div>
         </div>
-        <span className="stack"></span>
-        <span className="role"></span>
-        <span className="year"></span>
+        <div className="info-details">
+          {/* reusable component */}
+          <InfoCell label={"Stack"}>
+            {project.stack.map((s, i) => (
+              <Tag label={s} key={i} />
+            ))}
+          </InfoCell>
+          <InfoCell label={"role"}>
+            <span>Your role</span>
+          </InfoCell>
+          <InfoCell label={"Stack"}>
+            <span>year</span>
+          </InfoCell>
+        </div>
       </section>
       <section className="project-discuss">
-        <div>
-          <h6>the_problem</h6>
-          <p>Describe what was broken or missing, and who it affected</p>
-        </div>
-        <div>
-          <h6>the_solution</h6>
-          <p>Describe what you built and the main idea behind it.</p>
-        </div>
+        <InfoCell label={"> the_problem"}>
+          <span>Describe what was broken or missing, and who it affected.</span>
+        </InfoCell>
+        <InfoCell label={"> the_solution"}>
+          <span>Describe what you built and the main idea behind it.</span>
+        </InfoCell>
         <div className="build-log">
           <ul>{/* render logs */}</ul>
         </div>
