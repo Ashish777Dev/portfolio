@@ -8,12 +8,12 @@ const HeroSection = () => {
         <br />
         <span className="green">I build things that work.</span>
       </h1>
-      <p>
+      <p className="work-description">
         Junior web developer, open to work. I build full-stack apps with the
         MERN stack.
       </p>
       <div className="btns">
-        <a className="btn" href="#projects">
+        <a className="btn " href="#projects">
           run projects
         </a>
         <a className="btn ghost" href="#contact">
