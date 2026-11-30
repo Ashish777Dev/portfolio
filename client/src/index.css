@@ -7,13 +7,19 @@
   --green: #00ff9c;
   --mono: "JetBrains Mono", monospace;
   --sans: "Inter", sans-serif;
-  --pad: 1rem;
+  --pad: 2rem;
   --section-gap: 4rem;
+  --skill-tab-gap: 0.9rem;
 }
 * {
   margin: 0px;
   padding: 0px;
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
@@ -120,24 +126,28 @@ body {
 .hero {
   font-family: var(--mono);
   font-weight: 700;
+  background-color: var(--bg);
+  margin: var(--section-gap) 0;
 }
 .hero h1 {
-  font-size: clamp(30px, 4vw, 68px);
+  font-size: clamp(1.3rem, 4vw, 2.5rem);
   overflow-wrap: anywhere;
   color: var(--text);
 }
+
 .hero h1 .green {
   color: var(--green);
-  font-size: clamp(20px, 4vw, 40px);
+  /* font-size: clamp(20px, 4vw, 40px); */
+  font-size: clamp(1rem, 2.4vw, 1.8rem);
 }
 .hero .prompt {
   color: var(--muted);
 }
 
-.hero p {
+.hero .work-description {
   color: var(--muted);
   font-family: var(--sans);
-  font-size: 1.6rem;
+  font-size: clamp(1rem, 2.4vw, 1.8rem);
   font-weight: 400;
   max-width: 700px;
 }
@@ -165,6 +175,7 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-decoration: none;
 }
 
 .btn.ghost {
@@ -181,6 +192,12 @@ p {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 10px;
   margin: 0px auto;
+  background-color: var(--bg);
+}
+
+.project-section .title {
+  /* from the first column line to the last", so it takes the full row. */
+  grid-column: 1 / -1;
 }
 
 /* card style */
@@ -240,15 +257,13 @@ p {
   font-size: 0.8rem;
   color: var(--text);
   background: var(--bg);
-  margin: 0px 0.1rem;
+  margin: 0.1rem;
 }
 
 /* reusable info-cell style */
 
 .info-cell {
   padding: 1rem 1.25rem;
-  border: 1px solid var(--line);
-  border-top: 2px solid var(--green);
   background: var(--card);
   flex-grow: 1;
 }
@@ -256,8 +271,54 @@ p {
 .info-cell small {
   display: block;
   margin-bottom: 0.5rem;
-  font-size: 12px;
+  font-size: 15px;
   color: var(--muted);
+  font-family: var(--mono);
+  margin: 0.6rem 0;
+}
+
+/* reusable Title style */
+.title {
+  color: var(--green);
+  font-family: var(--mono);
+  letter-spacing: 2px;
+  font-size: clamp(20px, 2vw, 25px);
+  margin: 0.5rem 0;
+}
+.skill-section {
+  padding: 0 var(--pad);
+  margin: var(--section-gap) 0;
+  background-color: var(--bg);
+}
+.skill-section .info-cell {
+  border-bottom: 1px solid var(--line);
+}
+.skill-section .tag::before {
+  content: "./";
+  color: var(--green);
+}
+.skill-section .info-cell small::before {
+  content: "$";
+  color: var(--green);
+  margin-right: 0.4rem;
+}
+.skill-content {
+  border: 1px solid var(--green);
+  border-radius: 0.4rem;
+  padding: 0.3rem;
+}
+
+@media (max-width: 480px) {
+  :root {
+    --pad: 1rem;
+    --section-gap: 1rem;
+  }
+  .App {
+    padding: 0 0.4rem;
+  }
+  .btns .btn {
+    flex-grow: 1;
+  }
 }
 
 @media screen and (max-width: 768px) {
@@ -272,7 +333,7 @@ p {
     transition: 0.4s all ease-in-out;
   }
   nav.toggle {
-    height: 150px;
+    height: 200px;
   }
   nav .links {
     flex-basis: 100%;
