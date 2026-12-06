@@ -1,6 +1,8 @@
 const HeroSection = () => {
   return (
     <section className="hero" id="top">
+      <div className="pattern-glow" aria-hidden="true"></div>
+      <div className="pattern-dots" aria-hidden="true"></div>
       <div className="prompt">$ whoami</div>
       <h1>
         &gt; Hi, I&apos;m{" "}
